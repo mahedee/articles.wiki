@@ -1,7 +1,6 @@
 ## Categories
-### AI & Machine Learning
 <details>
-<summary>Click to expand!</summary>
+<summary>AI & Machine Learning</summary>
     * Article 1
     * Article 2
 </details>
