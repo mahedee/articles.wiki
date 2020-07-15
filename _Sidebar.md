@@ -1,8 +1,9 @@
 ## Categories
 <details>
 <summary>AI & Machine Learning</summary>
-* With some  
-* Sub bullets  
+  ## Heading
+  1. With some  
+  2. Sub bullets  
 </details>
 
 # A collapsible section with markdown
