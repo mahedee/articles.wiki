@@ -1,3 +1,10 @@
+## Categories
+### AI & Machine Learning
+<details>
+    * Article 1
+    * Article 2
+</details>
+
 # A collapsible section with markdown
 <details>
   <summary>Click to expand!</summary>
