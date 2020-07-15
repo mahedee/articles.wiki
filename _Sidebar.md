@@ -1,12 +1,20 @@
 ## Categories
 <details>
 <summary>AI & Machine Learning</summary>
-  ## Heading
-  1. With some  
-  2. Sub bullets  
+
+  * With some  
+  * Sub bullets  
 </details>
 
-# A collapsible section with markdown
+<details>
+<summary>Microservices</summary>
+
+  * With some  
+  * Sub bullets  
+</details>
+
+
+# Others
 <details>
   <summary>Click to expand!</summary>
   
