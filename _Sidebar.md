@@ -1,9 +1,9 @@
 ## Categories
 <details>
-<summary>AI & Machine Learning</summary>
+<summary>ASP.NET Core</summary>
 
-  * With some  
-  * Sub bullets  
+  * [Implementation of swagger in a asp.net core web api using in memory database
+](https://github.com/mahedee/articles/blob/master/dot-net-core/implement-swagger-in-asp.net-core-web-api-using-in-memory-db.md)
 </details>
 
 <details>
